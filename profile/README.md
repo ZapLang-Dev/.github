@@ -27,7 +27,7 @@ fn main():
 ## Status (honest)
 
 - **v2.11.19 — B4 acceptance contract certified**: genuine Zap-produced seed evidence passed on Linux, Windows, and macOS; VM 66/66 opcodes, 31/31 builtins, 1,263 lowering fixtures in CI.
-- Native binary release assets are being finalized — build from source until they are verified on the release page.
+- **Native binary assets published** for v2.11.19 (Linux x86_64 / Windows x86_64 / macOS ARM64, with SHA-256 checksums, signatures, and provenance; no macOS x64 archive). Clean-machine install verification is still pending.
 - The shipped CLI is still the Rust reference (`self_hosted=false`); Zap building itself entirely is the next stage.
 - Parser, type inference, typed IR, and diagnostics are being generalized beyond the certified corpus — conformance gates are landing step by step.
 
