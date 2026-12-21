@@ -15,6 +15,7 @@ Zap is a simple AI-native programming language for writing, checking, and safely
 | Start an API project | [zap-starter](https://github.com/ZapLang-Dev/zap-starter) |
 | Find packages | [zap-packages](https://github.com/ZapLang-Dev/zap-packages) |
 | Editor highlighting / grammar | [zap-grammar](https://github.com/ZapLang-Dev/zap-grammar) |
+| Get Zap support in VS Code | [ZapLang for VS Code (Marketplace)](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) |
 | Language source + releases | [hidecard/zap](https://github.com/hidecard/zap) |
 
 ## Hello, Zap
