@@ -46,3 +46,11 @@ We say exactly what is proven and what is not. No inflated claims.
 ## Community rules
 
 Be kind, be specific, show code. Myanmar and English are both welcome everywhere.
+
+
+## Community update (v2.12)
+
+- **Current release: Zepa v2.12.0.** The SDKs are v0.2.0 and wrap the `zepa` CLI — they do not bundle the binary, so install Zepa v2.12.0 first. SDK P0 gaps are still open; treat SDK examples as early and report what does not run.
+- 🌱 **10 starter issues** labelled `good first issue` / `help wanted`: [hidecard/zepa issues #37–#46](https://github.com/hidecard/zepa/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) — SDK quickstart, agent example, troubleshooting, native_hello test, Myanmar glossary, JSON loader, common mistakes, word-counter, VSCode guide, Go BinaryArgs.
+- 🧩 YAML issue templates and a pull request template are now in [hidecard/zepa/.github](https://github.com/hidecard/zepa/tree/master/.github).
+- 💬 Follow along in [Discussions](https://github.com/hidecard/zepa/discussions): roadmap (#28), welcome (#22), show and tell (#29).
