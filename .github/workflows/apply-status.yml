@@ -1,0 +1,33 @@
+name: Apply status section
+on:
+  push:
+    paths: ['.github/workflows/apply-status.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {token: "${{ secrets.GITHUB_TOKEN }}", ref: main}
+      - name: Replace status section
+        run: |
+          set -e
+          git config user.name "hidecard"
+          git config user.email "hidecard@users.noreply.github.com"
+          python3 - <<'PY'
+          import re, pathlib
+          p = pathlib.Path('profile/README.md')
+          t = p.read_text()
+          s = pathlib.Path('status-section.md').read_text().strip()
+          t, n = re.subn(r'(?ms)^## Status \(honest\)\n.*?(?=^## Get involved)', lambda m: s + '\n\n', t)
+          assert n == 1, n
+          t, n = re.subn(r'(?ms)\n*^## Community update.*\Z', lambda m: '\n', t)
+          assert n == 1, n
+          p.write_text(t)
+          PY
+          rm -f status-section.md .github/workflows/apply-status.yml
+          git add -A
+          git commit -m "docs: B4 certified status (CI #1231)"
+          git push origin main
