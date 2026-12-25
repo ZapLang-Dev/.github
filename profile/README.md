@@ -11,7 +11,7 @@ Zepa is a simple AI-native programming language for writing, checking, and safel
 | I want to… | Go to |
 |---|---|
 | Learn Zepa step by step (EN/MM lessons) | [ZEPA-Docs](https://github.com/ZepaLang-Dev/Zepa-Docs) |
-| Try Zepa in browser (playground/templates/registry; V1 subset preview, not real compiler) | [Zepa Studio](https://zepalang-dev.github.io/zepa-studio/) ([repo](https://github.com/ZepaLang-Dev/zepa-studio)) |
+| Try Zepa in browser (playground/templates/registry; browser Playground runs the real Zepa evaluator compiled to WebAssembly (WASM compiler), subset fallback if WASM fails to load) | [Zepa Studio](https://zepalang-dev.github.io/zepa-studio/) ([repo](https://github.com/ZepaLang-Dev/zepa-studio)) |
 | See real sample programs | [zepa-samples](https://github.com/ZepaLang-Dev/zepa-samples) |
 | Start an API project | [zepa-starter](https://github.com/ZepaLang-Dev/zepa-starter) |
 | Find packages | [zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages) |
