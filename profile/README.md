@@ -11,10 +11,10 @@ Zepa is a simple AI-native programming language for writing, checking, and safel
 | I want to… | Go to |
 |---|---|
 | Learn Zepa step by step (EN/MM lessons) | [ZEPA-Docs](https://github.com/ZepaLang-Dev/Zepa-Docs) |
-| Try Zepa in browser (playground/templates/registry; browser Playground runs the real Zepa evaluator compiled to WebAssembly (WASM compiler), subset fallback if WASM fails to load) (18 examples, 9 registry packages) — embed mode `?embed=1` | [Zepa Studio](https://zepalang-dev.github.io/zepa-studio/) ([repo](https://github.com/ZepaLang-Dev/zepa-studio)) |
+| Try Zepa in browser (playground/templates/registry; browser Playground runs the real Zepa evaluator compiled to WebAssembly (WASM compiler), subset fallback if WASM fails to load) | [Zepa Studio](https://zepalang-dev.github.io/zepa-studio/) ([repo](https://github.com/ZepaLang-Dev/zepa-studio)) |
 | See real sample programs | [zepa-samples](https://github.com/ZepaLang-Dev/zepa-samples) |
 | Start an API project | [zepa-starter](https://github.com/ZepaLang-Dev/zepa-starter) |
-| Find packages | [zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages) |
+| Find packages | [zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages) — registry live: `test` / `json` / `log` 0.1.0 ([index](https://zepalang-dev.github.io/zepa-packages/index.json)) |
 | Editor highlighting / grammar | [zepa-grammar](https://github.com/ZepaLang-Dev/zepa-grammar) |
 | Get Zepa support in VS Code | [ZepaLang for VS Code (Marketplace)](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) |
 | Language source + releases | [hidecard/zepa](https://github.com/hidecard/zepa) |
@@ -48,6 +48,18 @@ fn main():
   `zepa-sdk`, Go module `github.com/ZepaLang-Dev/zepa-sdk-go`. They wrap
   the `zepa` CLI and do not bundle the binary; install Zepa v2.12.0 first.
 
+- **Package registry live (2026-12-26)** — static index at
+  https://zepalang-dev.github.io/zepa-packages/index.json
+  with first official packages `test` / `json` / `log` 0.1.0 (zero
+  permissions, zero dependencies, SHA-256-checksummed; validate workflow
+  green). Index is checksum-verified; maintainer signing
+  (`index.json.asc`) is pending, so signature verification is not claimed.
+  CLI `zepa search`/`info`/`add`/`remove`/`clean`/`publish --dry-run`
+  batch is prepared but **not in released v2.12.0 yet**.
+
+- **Community:** good-first issues #37–#46 refreshed and batch #49–#58
+  opened in hidecard/zepa; roadmap update in Discussion #28.
+
 - The shipped CLI is still the Rust reference (`self_hosted=false`); Zepa
   building itself entirely is the next stage.
 
@@ -59,7 +71,7 @@ We say exactly what is proven and what is not. No inflated claims.
 ## Get involved
 
 - 💬 Ask questions and share what you built in **Discussions**
-- 🌱 Pick a **good first issue** — docs, samples, and tests are perfect first contributions
+- 🌱 Pick a **good first issue** (#37–#46, #49–#58 in hidecard/zepa) — docs, samples, and tests are perfect first contributions
 - 📚 Improve the EN/MM lessons in ZEPA-Docs
 - 🧪 Add a sample project to zepa-samples
 - 🐛 Report bugs with `zepa check --json` output attached
