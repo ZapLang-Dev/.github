@@ -14,7 +14,7 @@ Zepa is a simple AI-native programming language for writing, checking, and safel
 | Try Zepa in browser (playground/templates/registry; browser Playground runs the real Zepa evaluator compiled to WebAssembly (WASM compiler), subset fallback if WASM fails to load) | [Zepa Studio](https://zepalang-dev.github.io/zepa-studio/) ([repo](https://github.com/ZepaLang-Dev/zepa-studio)) |
 | See real sample programs | [zepa-samples](https://github.com/ZepaLang-Dev/zepa-samples) |
 | Start an API project | [zepa-starter](https://github.com/ZepaLang-Dev/zepa-starter) |
-| Find packages | [zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages) — registry live: `test` / `json` / `log` 0.1.0 ([index](https://zepalang-dev.github.io/zepa-packages/index.json)) |
+| Find packages | [zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages) — registry live: `test` / `json` / `log` / `sqlite` / `jwt` 0.1.0 (sqlite/jwt live, need v2.13 binary) ([index](https://zepalang-dev.github.io/zepa-packages/index.json)) |
 | Editor highlighting / grammar | [zepa-grammar](https://github.com/ZepaLang-Dev/zepa-grammar) |
 | Get Zepa support in VS Code | [ZepaLang for VS Code (Marketplace)](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) |
 | Language source + releases | [hidecard/zepa](https://github.com/hidecard/zepa) |
@@ -50,7 +50,7 @@ fn main():
 
 - **Package registry live (2026-12-26)** — static index at
   https://zepalang-dev.github.io/zepa-packages/index.json
-  with first official packages `test` / `json` / `log` 0.1.0 (zero
+  with official packages (5) `test` / `json` / `log` / `sqlite` / `jwt` 0.1.0 (sqlite/jwt live, need v2.13 binary) (zero
   permissions, zero dependencies, SHA-256-checksummed; validate workflow
   green). Index is checksum-verified; maintainer signing
   (`index.json.asc`) is pending, so signature verification is not claimed.
