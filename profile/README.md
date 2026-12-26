@@ -14,7 +14,7 @@ Zepa is a simple AI-native programming language for writing, checking, and safel
 | Try Zepa in browser (playground/templates/registry; browser Playground runs the real Zepa evaluator compiled to WebAssembly (WASM compiler), subset fallback if WASM fails to load) | [Zepa Studio](https://zepalang-dev.github.io/zepa-studio/) ([repo](https://github.com/ZepaLang-Dev/zepa-studio)) |
 | See real sample programs | [zepa-samples](https://github.com/ZepaLang-Dev/zepa-samples) |
 | Start an API project | [zepa-starter](https://github.com/ZepaLang-Dev/zepa-starter) |
-| Find packages | [zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages) — registry live: `test` / `json` / `log` / `sqlite` / `jwt` 0.1.0 (sqlite/jwt live, need v2.13 binary) ([index](https://zepalang-dev.github.io/zepa-packages/index.json)) |
+| Find packages | [zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages) — registry live: `test`/`json`/`log`/`sqlite`/`jwt`/`csv`/`http`/`math`/`time`/`validation` 0.1.0 (10 live packages) ([index](https://zepalang-dev.github.io/zepa-packages/index.json)) |
 | Editor highlighting / grammar | [zepa-grammar](https://github.com/ZepaLang-Dev/zepa-grammar) |
 | Get Zepa support in VS Code | [ZepaLang for VS Code (Marketplace)](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) |
 | Language source + releases | [hidecard/zepa](https://github.com/hidecard/zepa) |
@@ -26,31 +26,31 @@ fn main():
     say "Hello, Zepa!"
 ```
 
-<!-- Replace the live org profile "## Status (honest)" section (stale v2.11.19,
-     fetched 2026-12-25) with this section; keep "Community update (v2.12)"
-     below it, or fold its SDK/issues lines in and delete that heading. -->
+
+     
+     
 ## Status (honest)
 
-- **v2.12.0 — B4 acceptance contract certified, re-earned under the Zepa
-  name**: full-evidence CI #1231 on master `32e80f9` (2026-12-25) passed
-  20/20 jobs (0 failed / 0 cancelled / 0 skipped), including B4 Platform
-  Evidence on Linux, Windows, and macOS. First earned under the former Zap
-  name (v2.11.19). VM 66/66 opcodes, 31/31 builtins, 1,263 lowering
-  fixtures in CI. Announcement:
-  https://github.com/hidecard/zepa/discussions/47
+- **v2.13.0 — Parser Host, Registry, AI-Native SDK (published 2026-12-26, tag on `f18556d`)**
+  CI #1285 on `f18556d` finished 15 passed / 0 failed / 1 cancelled / 2 skipped —
+  the macOS runner job was cancelled before a runner was acquired, so this is
+  **not full green** and is not claimed as macOS CI-green. `self_hosted: false`.
+  Release: https://github.com/hidecard/zepa/releases/tag/v2.13.0
+  Roadmap: https://github.com/hidecard/zepa/discussions/28
+  
 
-- **Native binary assets published** for v2.12.0 (18 assets: Linux x86_64 /
+- **Native binary assets published** for v2.13.0 (16 assets verified: Linux x86_64 /
   Windows x86_64 / macOS ARM64 archives with SHA-256 checksums, detached
   signatures, manifest and signed provenance; no macOS x64 archive).
   Clean-machine Linux verification passed 2026-12-24.
 
 - **SDKs v0.2.0 live** — npm `@zepalang/sdk`, PyPI `zepa-sdk`, crates.io
   `zepa-sdk`, Go module `github.com/ZepaLang-Dev/zepa-sdk-go`. They wrap
-  the `zepa` CLI and do not bundle the binary; install Zepa v2.12.0 first.
+  the `zepa` CLI and do not bundle the binary; install Zepa v2.13.0 first.
 
 - **Package registry live (2026-12-26)** — static index at
   https://zepalang-dev.github.io/zepa-packages/index.json
-  with official packages (5) `test` / `json` / `log` / `sqlite` / `jwt` 0.1.0 (sqlite/jwt live, need v2.13 binary) (zero
+  with 10 official live packages `test`/`json`/`log`/`sqlite`/`jwt`/`csv`/`http`/`math`/`time`/`validation` 0.1.0 (10 live packages) (zero
   permissions, zero dependencies, SHA-256-checksummed; validate workflow
   green). Index is checksum-verified; maintainer signing
   (`index.json.asc`) is pending, so signature verification is not claimed.
