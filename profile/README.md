@@ -55,7 +55,7 @@ fn main():
   green). Index is checksum-verified; maintainer signing
   (`index.json.asc`) is pending, so signature verification is not claimed.
   CLI `zepa search`/`info`/`add`/`remove`/`clean`/`publish --dry-run`
-  batch is **now on master** (mega-2, `612cab0`), but **not in the released v2.12.0 binary yet** — a next release is needed. Also on master in `612cab0`: type inference, diagnostics parity, guest SQLite `db_*` builtins, and crypto `sha256`/`hmac`/`base64url` builtins (also not in v2.12.0).
+  batch is in v2.13.0 (mega-2, `612cab0`), in the released v2.13.0 binary — a next release is needed. Also on master in `612cab0`: type inference, diagnostics parity, guest SQLite `db_*` builtins, and crypto `sha256`/`hmac`/`base64url` builtins (in v2.13.0).
 
 - **Community:** good-first issues #37–#46 refreshed and batch #49–#58
   opened in hidecard/zepa; roadmap update in Discussion #28.
